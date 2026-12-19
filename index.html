@@ -6,12 +6,12 @@
 <title>needy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#0a0a0b; --plum:#151517; --wine:#262629; --rose:#9c9ca5; --blush:#e4e4e9;
   --bone:#efeff2; --mist:#8b8b94;
-  --display:"New Rocker","Times New Roman",serif;
+  --display:"Quicksand","Trebuchet MS",sans-serif;
   --body:"Quicksand","Trebuchet MS",sans-serif;
 }
 *{box-sizing:border-box;margin:0}
@@ -27,9 +27,10 @@ a,button{font-family:inherit}
 .mascot{width:200px;height:200px;border-radius:50%;border:3px solid var(--rose);background:repeating-linear-gradient(45deg,var(--wine) 0 12px,#2d2d30 12px 24px);display:grid;place-items:center;color:var(--blush);font-size:1.1rem;justify-self:center}
 .socials{display:flex;gap:10px;justify-content:center;margin-top:16px}
 .socials a{width:42px;height:42px;border-radius:50%;border:2px solid var(--mist);display:grid;place-items:center;color:var(--bone);text-decoration:none;font-size:1.1rem}
+.socials a span{filter:grayscale(1)}
 .socials a:hover{border-color:var(--blush);color:var(--blush)}
 .intro{text-align:center}
-.intro h1{font-family:var(--display);font-size:clamp(3rem,8vw,4.6rem);line-height:1;color:var(--blush);margin-bottom:10px}
+.intro h1{font-family:var(--display);font-weight:700;font-size:clamp(3rem,8vw,4.6rem);line-height:1;color:var(--blush);margin-bottom:10px}
 .intro p{max-width:34ch;margin:0 auto;color:var(--bone)}
 .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
 .pill{border-radius:999px;padding:12px 28px;font-weight:700;font-size:1rem;cursor:pointer;border:2px solid var(--rose);text-decoration:none;display:inline-block;transition:transform .15s}
@@ -60,7 +61,7 @@ footer{text-align:center;color:var(--mist);font-size:.9rem;padding-bottom:8px}
 dialog{margin:auto;border:3px solid var(--rose);border-radius:28px;background:var(--plum);color:var(--bone);padding:28px;width:min(92vw,420px)}
 dialog::backdrop{background:rgba(10,6,14,.75)}
 .close{position:absolute;top:12px;right:14px;background:none;border:0;color:var(--mist);font-size:1.6rem;cursor:pointer}
-.modal-title{font-family:var(--display);font-size:2rem;color:var(--blush);margin-bottom:14px}
+.modal-title{font-family:var(--display);font-weight:700;font-size:2rem;color:var(--blush);margin-bottom:14px}
 .tabs{display:flex;gap:8px;margin-bottom:18px}
 .tabs button{flex:1;border:2px solid var(--wine);background:transparent;color:var(--mist);border-radius:999px;padding:8px;font-weight:700;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--wine);color:var(--bone);border-color:var(--rose)}
@@ -105,9 +106,9 @@ input:focus{border-color:var(--rose);outline:none}
       <div>
         <div class="mascot">mascot goes here</div>
         <div class="socials">
-          <a href="#" aria-label="Social link one">&#9790;</a>
-          <a href="#" aria-label="Social link two">&#10022;</a>
-          <a href="#" aria-label="Social link three">&#10084;</a>
+          <a href="#" aria-label="Social link one"><span aria-hidden="true">&#128062;</span></a>
+          <a href="#" aria-label="Social link two"><span aria-hidden="true">&#128062;</span></a>
+          <a href="#" aria-label="Social link three"><span aria-hidden="true">&#128062;</span></a>
         </div>
       </div>
       <div class="intro">
